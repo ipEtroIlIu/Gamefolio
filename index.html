@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Gamefolio</title>
+		<link rel="stylesheet" href="style.css" />
+		<link rel="icon" type="image/png" href="images/favicon.png">
+	</head>
+
+	<body>
+		<h1>Не каждое путешествие стоит повторять</h1>
+
+		<div class="section">
+			<h2>Но каждое стоит помнить...</h2>
+			<div id="played" class="grid"></div>
+		</div>
+		<div id="search-widget" class="search-widget" role="search">
+			<label class="visually-hidden" for="game-search">Найти игру</label>
+			<input id="game-search" class="game-search" type="search" placeholder="Найти игру..." autocomplete="off" tabindex="-1" />
+			<button id="search-toggle" class="search-toggle" type="button" aria-label="Открыть поиск" aria-expanded="false" aria-controls="game-search">
+				<svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+					<circle cx="10.8" cy="10.8" r="6.3"></circle>
+					<path d="m15.5 15.5 4.2 4.2"></path>
+				</svg>
+				<svg class="clear-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+					<path d="m6 6 12 12M18 6 6 18"></path>
+				</svg>
+			</button>
+		</div>
+		<script src="script.js"></script>
+	</body>
+</html>
